@@ -41,16 +41,18 @@ POST /attach
 }
 ```
 
-* `limits` - applies limits to the cgroups corresponding to the session. Currently, pids, cpus, and memory can be limited.
+* `limits` - applies limits to the cgroups corresponding to the session. Currently, cpus, pids, and memory can be limited.
 ```
 POST /limits
 {
     "session_id" : "793a6dfe19c145c6ad2288824bff6f12",
     "secret" : "32a125046bb443bd8ed53e2590bc4ceb44d175df",
-    "pids" : 16,
-    "memory" : "256M",
-    "cpus" : 1,
-    "cpu_offset" : 1
+    "limits" : {
+        "cpus" : 1,
+        "cpus_offset" : 1,
+        "pids" : 16,
+        "memory" : "256M",
+    }
 }
 ```
 ```
