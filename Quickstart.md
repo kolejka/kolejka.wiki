@@ -69,6 +69,7 @@ pip install KolejkaWorker
 ```
 ```sh
 sudo kolejka-observer --detach
+```
 ```sh
 kolejka-worker execute sample sample-result-local
 ```
