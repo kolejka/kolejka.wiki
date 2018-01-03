@@ -3,7 +3,7 @@ If you want to take **kolejka** for a quick test drive, then follow these instru
 1. Create a python environment.
   * Install `venv` module for python:
 ```sh
-sudo apt install python3-venv
+sudo apt-get install python3-venv
 ```
   * Create python virtual environment. We will be using folder `kolejka-test` for that:
 ```sh
@@ -57,10 +57,18 @@ kolejka-client --config-file kolejka-test/kolejka.conf execute sample sample-res
   * Some details about the execution can be found in `sample-result/kolejka_result.json`
 6. Write more tasks.
 7. You can execute tasks on your own computer.
+  * Install docker. See [instructions](https://www.docker.com/community-edition). For ubuntu xenial, run:
+```sh
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu xenial stable"
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key 7EA0A9C3F273FCD8
+sudo apt-get install docker-ce
+```
   * While in virtual environment (`source kolejka-test/bin/activate`):
 ```sh
 pip install KolejkaWorker
 ```
+```sh
+sudo kolejka-observer --detach
 ```sh
 kolejka-worker execute sample sample-result-local
 ```
