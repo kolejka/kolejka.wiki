@@ -55,7 +55,7 @@ kolejka-client --config-file kolejka-test/kolejka.conf execute sample sample-res
   * Wait for the command to end.
   * If everything went right, you can now inspect file `sample-result/console.txt` which contains the console output of the executed command.
   * Some details about the execution can be found in `sample-result/kolejka_result.json`
-6. Write more tasks. Consult [specification](https://github.com/kolejka/kolejka/wiki/Task) for all the features.
+6. Write more tasks. Consult [specification](Task) for all the features.
 7. You can execute tasks on your own computer.
   * Install docker. See [instructions](https://www.docker.com/community-edition). For ubuntu xenial, run:
 ```sh

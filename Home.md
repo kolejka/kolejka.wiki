@@ -2,9 +2,9 @@ Welcome to the kolejka documentation.
 
 See [Quickstart](Quickstart) and some [Examples](Examples).
 
-Check [Task](Task) and [Result](Result) specification.
+Consult [Task](Task) and [Result](Result) specification.
 
-Or subproject documantation:
+Or read subproject documentation:
 * [Server](Server)
 * [Client](Client)
 * [Observer](Observer)
