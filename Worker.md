@@ -1,4 +1,4 @@
-*kolejka-worker* is a command line program that you can use to execute a single Kolejka Task.
+**kolejka-worker** is a command line program that you can use to execute a single Kolejka Task.
 The task is executed locally on your computer.
 There are two modes of execution:
 
