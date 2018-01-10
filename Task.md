@@ -4,6 +4,18 @@ Task specification
 {
     "id" : "str",
     "image" : "str",
+    "files" : {
+        "str" : "file",
+        "..." : "..."
+    },
+    "args" : [ "str", "..." ],
+    "environment" : {
+        "str" : "str",
+        "..." : "..."
+    },
+    "stdin" : "str",
+    "stdout" : "str",
+    "stderr" : "str",
     "requires" : [ "str", "..." ],
     "exclusive" : "bool",
     "limits" : {
@@ -15,17 +27,6 @@ Task specification
         "storage" : "mem",
         "time" : "time"
     }
-    "environment" : {
-        "str" : "str",
-        "..." : "..."
-    }
-    "args" : [ "str", "..." ],
-    "stdin" : "str",
-    "stdout" : "str",
-    "stderr" : "str",
-    "files" : {
-        "str" : "file",
-        "..." : "..."
-    }
 }
 ```
+
