@@ -4,6 +4,8 @@ See [Quickstart](Quickstart) and some [Examples](Examples).
 
 Consult [Task](Task) and [Result](Result) specification.
 
+
+
 Read documentation of subprojects:
 * [Server](Server)
 * [Client](Client)
@@ -11,4 +13,4 @@ Read documentation of subprojects:
 * [Worker](Worker)
 * [Foreman](Foreman)
 
-Learn how to run your own [Grid](Grid).
+Learn how to write [Configuration](Configuration), use [Ubuntu](Ubuntu) repositories, and run your own [Grid](Grid).
