@@ -1,4 +1,5 @@
 If you want to take **kolejka** for a quick test drive, then follow these instructions.
+[Ubuntu](Ubuntu) users can install kolejka from package repository.
 
 1. Create a python environment.
   * Install `venv` module for python:
@@ -21,16 +22,10 @@ pip install KolejkaClient
 [default]
 config=test
 repository=kolejka
-username=test
-password=tset
 [test]
 server=https://kolejka.matinf.uj.edu.pl/test/
-[dev]
-server=http://localhost:8000/
-[matinf.uj.edu.pl]
-server=https://kolejka.matinf.uj.edu.pl/kolejka/
-username=real
-password=laer
+username=test
+password=tset
 ```
 4. Write a sample task.
   * Create directory `sample` and edit `sample/kolejka_test.json`:
@@ -62,6 +57,10 @@ kolejka-client --config-file kolejka-test/kolejka.conf execute sample sample-res
 sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu xenial stable"
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key 7EA0A9C3F273FCD8
 sudo apt-get install docker-ce
+```
+  * Check that you can run docker. If not, then probably you should add your user to the group `docker`.
+```sh
+docker run -it ubuntu:latest
 ```
   * While in virtual environment (`source kolejka-test/bin/activate`):
 ```sh
