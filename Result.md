@@ -5,7 +5,10 @@ Result specification
     "id" : "str",
     "result" : "int",
     "files" : {
-        "str" : "file",
+        "str" : {
+            "path" : "str",
+            "reference" : "str"
+        },
         "..." : "..."
     },
     "stdout" : "str",

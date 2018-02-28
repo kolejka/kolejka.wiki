@@ -80,5 +80,5 @@ Each element of the list specifies:
 - `strip` is the number of leading folders to strip from the file name
 - `prefix` is the folder into which matching files are put
 
-For example `{ "glob" : "result/**", "strip" : 2`, "prefix" : "res" }` will collect file from path `result/a/b.txt` in the container and store it in the file `res/b/txt` in the result.
+For example `{ "glob" : "result/**", "strip" : 2, "prefix" : "res" }` will collect file from path `result/a/b.txt` in the container and store it in the file `res/b/txt` in the result.
 
