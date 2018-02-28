@@ -30,7 +30,7 @@ password=tset
   * Create directory `sample` and edit `sample/kolejka_test.json`:
 ```json
 {
-    "image"  : "ubuntu:xenial",
+    "image"  : "kolejka/ubuntu:xenial",
     "args"   : [ "uname" ],
     "limits" : {
         "memory" : "64M",
