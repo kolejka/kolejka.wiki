@@ -5,7 +5,10 @@ Task specification
     "id" : "str",
     "image" : "str",
     "files" : {
-        "str" : "file",
+        "str" : {
+            "path" : "str",
+            "reference" : "str"
+        },
         "..." : "..."
     },
     "args" : [ "str", "..." ],
@@ -32,8 +35,42 @@ Task specification
             "glob" : "str",
             "strip" : "int",
             "prefix" : "str"
-        }, "..."
+        },
+        "..."
     ]
 }
 ```
+
+`id` is anything you like.
+When you submit task to kolejka server, it is going to get a new id anyway.
+
+`image` is the name of `docker` image that is used for the execution.
+You can use any image you like, but you should keep in mind, that `python3` must be operational in the container.
+Kolejka server may limit your choices.
+
+`files` is a list of files that should be included in the execution environment.
+Each file may specify a `path` (from which the file should be copied), or a `reference` (if it is stored on kolejka server).
+
+`args` is a command to run.
+
+`environment` is a set of ENV variables to set.
+
+`stdin` is the path to a file that should be redirected as standard input for the command.
+
+`stdout` and `stderr` is the path to a file that should contain the standard output / error of the command.
+If set, these files will be included in the result.
+
+`requires` is a list of tags that a foreman needs to provide to run the task.
+
+When task is `exclusive` then foreman can't schedule other tasks simultaneously.
+
+`limits` defines various resources limits for the task.
+These limits may be further decreased by kolejka server.
+
+`collect` is a list of files that should be collected after execution into the result.
+Each element of the list specifies:
+- `glob` is a shell glob that selects files to collect
+- `strip` is the number of leading folders to strip from the file name
+- `prefix` is the folder into which matching files are put
+For example `glob = result/**` with `strip = 2` and `prefix = res` will collect file `result/a/b.txt` to `res/b/txt`.
 
