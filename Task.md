@@ -45,7 +45,7 @@ Task specification
 When you submit task to kolejka server, it is going to get a new id anyway.
 
 `image` is the name of `docker` image that is used for the execution.
-You can use any image you like, but you should keep in mind, that `python3` must be operational in the container.
+You can use any image you like, but you should keep in mind, that `python3` must be operational inside the container.
 Kolejka server may limit your choices.
 
 `files` is a list of files that should be included in the execution environment.
@@ -57,20 +57,28 @@ Each file may specify a `path` (from which the file should be copied), or a `ref
 
 `stdin` is the path to a file that should be redirected as standard input for the command.
 
-`stdout` and `stderr` is the path to a file that should contain the standard output / error of the command.
+`stdout` / `stderr` is the path to a file that should contain the standard output / error of the command.
 If set, these files will be included in the result.
 
 `requires` is a list of tags that a foreman needs to provide to run the task.
 
 When task is `exclusive` then foreman can't schedule other tasks simultaneously.
 
-`limits` defines various resources limits for the task.
+`limits` defines various resource limits for the task.
 These limits may be further decreased by kolejka server.
+- `cpus` limits the number of cores used by the task
+- `cpus_offset` defines which cores are used (this will be set by a foreman to schedule tasks simultaneously)
+- `memory` limits the ammount of RAM used (in bytes)
+- `network`: if set to `no`, the container will not be connected to the network
+- `pids` limits the number of pids used
+- `storage` limits the ammount of disk used (in bytes)
+- `time` limits execution real time (in seconds)
 
 `collect` is a list of files that should be collected after execution into the result.
 Each element of the list specifies:
 - `glob` is a shell glob that selects files to collect
 - `strip` is the number of leading folders to strip from the file name
 - `prefix` is the folder into which matching files are put
+
 For example `glob = result/**` with `strip = 2` and `prefix = res` will collect file `result/a/b.txt` to `res/b/txt`.
 
