@@ -16,7 +16,6 @@ Example config file:
 ```ini
 [default]
 config=test
-repository=kolejka
 
 [test]
 server=https://kolejka.matinf.uj.edu.pl/test/

@@ -21,7 +21,6 @@ pip install KolejkaClient
 ```ini
 [default]
 config=test
-repository=kolejka
 [test]
 server=https://kolejka.matinf.uj.edu.pl/test/
 username=test

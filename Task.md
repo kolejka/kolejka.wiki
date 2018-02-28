@@ -26,7 +26,14 @@ Task specification
         "pids" : "int",
         "storage" : "mem",
         "time" : "time"
-    }
+    },
+    "collect" : [
+        {
+            "glob" : "str",
+            "strip" : "int",
+            "prefix" : "str"
+        }, "..."
+    ]
 }
 ```
 
