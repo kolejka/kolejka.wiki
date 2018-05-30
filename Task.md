@@ -28,7 +28,8 @@ Task specification
         "network" : "bool",
         "pids" : "int",
         "storage" : "mem",
-        "time" : "time"
+        "time" : "time",
+        "image" : "mem"
     },
     "collect" : [
         {
@@ -45,7 +46,7 @@ Task specification
 When you submit task to kolejka server, it is going to get a new id anyway.
 
 `image` is the name of `docker` image that is used for the execution.
-You can use any image you like, but you should keep in mind, that `python3` must be operational inside the container.
+You can use any image you like, but you should keep in mind, that some basic linux tools (like `sh`, `find`, `which`) must be operational inside the container.
 Kolejka server may limit your choices.
 
 `files` is a list of files that should be included in the execution environment.
@@ -73,6 +74,7 @@ These limits may be further decreased by kolejka server.
 - `pids` limits the number of pids used
 - `storage` limits the ammount of disk used (in bytes)
 - `time` limits execution real time (in seconds)
+- `image` limits the size of the docker image used (in bytes)
 
 `collect` is a list of files that should be collected after execution into the result.
 Each element of the list specifies:
