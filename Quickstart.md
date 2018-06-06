@@ -27,7 +27,7 @@ username=test
 password=tset
 ```
 4. Write a sample task.
-  * Create directory `sample` and edit `sample/kolejka_test.json`:
+  * Create directory `sample` and edit `sample/kolejka_task.json`:
 ```json
 {
     "image"  : "ubuntu",
