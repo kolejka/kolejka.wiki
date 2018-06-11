@@ -18,7 +18,7 @@ Example config file:
 config=test
 
 [test]
-server=https://kolejka.matinf.uj.edu.pl/test/
+server=test.kolejka.matinf.uj.edu.pl
 username=test
 password=tset
 
