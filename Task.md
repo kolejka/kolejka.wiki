@@ -28,8 +28,9 @@ Task specification
         "network" : "bool",
         "pids" : "int",
         "storage" : "mem",
-        "time" : "time",
-        "image" : "mem"
+        "image" : "mem",
+        "workspace" : "mem",
+        "time" : "time"
     },
     "collect" : [
         {
@@ -72,9 +73,10 @@ These limits may be further decreased by kolejka server.
 - `memory` limits the ammount of RAM used (in bytes)
 - `network`: if set to `no`, the container will not be connected to the network
 - `pids` limits the number of pids used
-- `storage` limits the ammount of disk used (in bytes)
-- `time` limits execution real time (in seconds)
+- `storage` limits the ammount of disk space used in the container file system (in bytes)
 - `image` limits the size of the docker image used (in bytes)
+- `workspace` limits the ammount of disk space used in the work directory (this is a separate file system) (in bytes)
+- `time` limits execution real time (in seconds)
 
 `collect` is a list of files that should be collected after execution into the result.
 Each element of the list specifies:
