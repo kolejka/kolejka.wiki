@@ -39,7 +39,8 @@ Task specification
             "prefix" : "str"
         },
         "..."
-    ]
+    ],
+    "callback_url" : "str"
 }
 ```
 
@@ -85,3 +86,7 @@ Each element of the list specifies:
 - `prefix` is the folder into which matching files are put
 
 For example, `{ "glob" : "result/**", "strip" : 2, "prefix" : "res" }` will collect file from the path `result/a/b.txt` in the container and store it in the file `res/b.txt` in the result.
+
+`callback_url` is a url that gets a callback from server upon getting a result for the task.
+Server sends a http or https POST request to the specified callback url.
+The content of the request is a json dictionary with task specification in the key `task`, and result specification in the key `result`.
